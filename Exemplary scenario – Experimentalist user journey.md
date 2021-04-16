@@ -1,5 +1,3 @@
-# Exemplary scenario – Experimentalist user journey
-
 Emma is a PhD student in the lab of Professor McGonagall. The group's research is focused on zebrafish proteome dynamics under changing environmental conditions. In Emma's first year she generated a knockout mutant that lacks in protein CV19. This already could demonstrate severe phenotypical responses under oxygen depleted conditions. Furthermore, she performed an proteomics experiment with a wild type and her mutant. She measured membrane protein samples from epithelial gill cells. 
 
 Professor McGonagall hands her an ARC named 'Response to chilling temperatures in Danio rerio'  and instructs her to add her CV19 proteomics research to this ARC. After reading '1 – Before we start' she has set up all prerequisites and opened her shell accordingly. To check the state of the ARC structure, Emma enters `arc a list` to list the studies and assays included within the ARC:
