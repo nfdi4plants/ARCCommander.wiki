@@ -1,7 +1,7 @@
 Contents  
-1. Before we start
-2. ARC initialization
-3. Investigation  
+1. [Before we start](https://github.com/nfdi4plants/arcCommander/wiki/Before_we_start)  
+2. [ARC initialization](https://github.com/nfdi4plants/arcCommander/wiki/ARC_initialization)  
+3. [Investigation](https://github.com/nfdi4plants/arcCommander/wiki/Investigation)  
 3.1 Addition of an isa.investigation.xlsx  
 3.2 Registering persons to investigation  
 3.2.1 Listing and inspecting registered persons  
@@ -11,7 +11,7 @@ Contents
 3.3.1 Listing and inspecting registered publications  
 3.3.2 Editing publication information  
 3.3.3 Removing a publication  
-4. Study  
+4. [Study](https://github.com/nfdi4plants/arcCommander/wiki/Study)  
 4.1 Addition of studies  
 4.2 Listing and inspecting registered studies  
 4.3 Editing study information  
@@ -24,7 +24,7 @@ Contents
 4.6.1 Listing and inspecting registered publications  
 4.6.2 Editing publication information  
 4.6.3 Removing a publication  
-5. Assay  
+5. [Assay](https://github.com/nfdi4plants/arcCommander/wiki/Assay)  
 5.1 Addition of assays  
 5.2 Listing and inspecting registered assays  
 5.3 Editing assay information  
