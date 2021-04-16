@@ -2,31 +2,31 @@ Content
 1. [Before we start](https://github.com/nfdi4plants/arcCommander/wiki/Before_we_start)  
 2. [ARC initialization](https://github.com/nfdi4plants/arcCommander/wiki/ARC_initialization)  
 3. [Investigation](https://github.com/nfdi4plants/arcCommander/wiki/Investigation)  
-3.1 Addition of an isa.investigation.xlsx  
-3.2 Registering persons to investigation  
-3.2.1 Listing and inspecting registered persons  
-3.2.2 Editing person information  
-3.2.3 Removing a person  
-3.3 Registering publications to investigation  
-3.3.1 Listing and inspecting registered publications  
-3.3.2 Editing publication information  
-3.3.3 Removing a publication  
+3.1 [Addition of an isa.investigation.xlsx](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#31-addition-of-an-isainvestigationxlsx)  
+3.2 [Registering persons to investigation](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#32-registering-persons-to-investigation)  
+3.2.1 [Listing and inspecting registered persons](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#321-listing-and-inspecting-registered-persons)  
+3.2.2 [Editing person information](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#322-editing-person-information)  
+3.2.3 [Removing a person](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#323-removing-a-person)  
+3.3 [Registering publications to investigation](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#33-registering-publications-to-investigation)  
+3.3.1 [Listing and inspecting registered publications](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#331-listing-and-inspecting-registered-publications)  
+3.3.2 [Editing publication information](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#332-editing-publication-information)  
+3.3.3 [Removing a publication](https://github.com/nfdi4plants/arcCommander/wiki/Investigation#333-removing-a-publication)  
 4. [Study](https://github.com/nfdi4plants/arcCommander/wiki/Study)  
-4.1 Addition of studies  
-4.2 Listing and inspecting registered studies  
-4.3 Editing study information  
-4.4 Removing studies  
-4.5 Registering persons to studies  
-4.5.1 Listing and inspecting registered persons  
-4.5.2 Editing person information  
-4.5.3 Removing a person  
-4.6 Registering publications to studies  
-4.6.1 Listing and inspecting registered publications  
-4.6.2 Editing publication information  
-4.6.3 Removing a publication  
+4.1 [Addition of studies](https://github.com/nfdi4plants/arcCommander/wiki/Study#41-addition-of-studies)  
+4.2 [Listing and inspecting registered studies](https://github.com/nfdi4plants/arcCommander/wiki/Study#42-listing-and-inspecting-registered-studies)  
+4.3 [Editing study information](https://github.com/nfdi4plants/arcCommander/wiki/Study#43-editing-study-information)  
+4.4 [Removing studies](https://github.com/nfdi4plants/arcCommander/wiki/Study#44-removing-studies)  
+4.5 [Registering persons to studies](https://github.com/nfdi4plants/arcCommander/wiki/Study#45-registering-persons-to-studies)  
+4.5.1 [Listing and inspecting registered persons](https://github.com/nfdi4plants/arcCommander/wiki/Study#451-listing-and-inspecting-registered-persons)  
+4.5.2 [Editing person information](https://github.com/nfdi4plants/arcCommander/wiki/Study#452-editing-person-information)  
+4.5.3 [Removing a person](https://github.com/nfdi4plants/arcCommander/wiki/Study#453-removing-a-person)  
+4.6 [Registering publications to studies](https://github.com/nfdi4plants/arcCommander/wiki/Study#46-registering-publications-to-studies)  
+4.6.1 [Listing and inspecting registered publications](https://github.com/nfdi4plants/arcCommander/wiki/Study#461-listing-and-inspecting-registered-publications)  
+4.6.2 [Editing publication information](https://github.com/nfdi4plants/arcCommander/wiki/Study#462-editing-publication-information)  
+4.6.3 [Removing a publication](https://github.com/nfdi4plants/arcCommander/wiki/Study#463-removing-a-publication)  
 5. [Assay](https://github.com/nfdi4plants/arcCommander/wiki/Assay)  
-5.1 Addition of assays  
-5.2 Listing and inspecting registered assays  
-5.3 Editing assay information  
-5.4 Removing assays  
-5.5 Moving assays  
+5.1 [Addition of assays](https://github.com/nfdi4plants/arcCommander/wiki/Assay#51-addition-of-assays)  
+5.2 [Listing and inspecting registered assays](https://github.com/nfdi4plants/arcCommander/wiki/Assay#52-listing-and-inspecting-registered-assays)  
+5.3 [Editing assay information](https://github.com/nfdi4plants/arcCommander/wiki/Assay#53-editing-assay-information)  
+5.4 [Removing assays](https://github.com/nfdi4plants/arcCommander/wiki/Assay#54-removing-assays)  
+5.5 [Moving assays](https://github.com/nfdi4plants/arcCommander/wiki/Assay#55-moving-assays)  
