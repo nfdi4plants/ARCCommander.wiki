@@ -1,4 +1,4 @@
-Contents  
+Content  
 1. [Before we start](https://github.com/nfdi4plants/arcCommander/wiki/Before_we_start)  
 2. [ARC initialization](https://github.com/nfdi4plants/arcCommander/wiki/ARC_initialization)  
 3. [Investigation](https://github.com/nfdi4plants/arcCommander/wiki/Investigation)  
