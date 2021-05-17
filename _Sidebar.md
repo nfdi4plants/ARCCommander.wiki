@@ -1,5 +1,5 @@
 Content  
-1. [Before we start](https://github.com/nfdi4plants/arcCommander/wiki/1.-Before_we-start)  
+1. [Before we start](https://github.com/nfdi4plants/arcCommander/wiki/1.-Before-we-start)  
 2. [ARC initialization](https://github.com/nfdi4plants/arcCommander/wiki/2.-ARC-initialization)  
 3. [Investigation](https://github.com/nfdi4plants/arcCommander/wiki/3.-Investigation)  
 3.1 [Addition of an isa.investigation.xlsx](https://github.com/nfdi4plants/arcCommander/wiki/3.-Investigation#31-addition-of-an-isainvestigationxlsx)  
