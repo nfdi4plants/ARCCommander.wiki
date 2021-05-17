@@ -1,4 +1,4 @@
-Content  
+__Content__  
 1. [Before we start](https://github.com/nfdi4plants/arcCommander/wiki/1.-Before-we-start)  
 2. [ARC initialization](https://github.com/nfdi4plants/arcCommander/wiki/2.-ARC-initialization)  
 3. [Investigation](https://github.com/nfdi4plants/arcCommander/wiki/3.-Investigation)  
@@ -30,3 +30,6 @@ Content
 5.3 [Editing assay information](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#53-editing-assay-information)  
 5.4 [Removing assays](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#54-removing-assays)  
 5.5 [Moving assays](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#55-moving-assays)  
+
+- [Exemplary scenario – Experimentalist user journey](https://github.com/nfdi4plants/arcCommander/wiki/Exemplary-scenario-%E2%80%93-Experimentalist-user-journey)
+- [Detailed usage instruction](https://github.com/nfdi4plants/arcCommander/wiki/Detailed-usage-instruction)
