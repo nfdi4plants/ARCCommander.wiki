@@ -58,7 +58,7 @@ Here is the current help dump from the command line tool:
 #### Top level:
 
 ```powershell
-USAGE: ArcCommander.exe [--help] [--workingdir <working directory>] [--verbosity <verbosity>]
+USAGE: arc [--help] [--workingdir <working directory>] [--verbosity <verbosity>]
                         [<subcommand> [<options>]]
 
 SUBCOMMANDS:
@@ -73,7 +73,7 @@ SUBCOMMANDS:
     configuration, config <verb and args>
                           Configuration editing
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -88,7 +88,7 @@ OPTIONS:
 #### init: 
 
 ```powershell
-USAGE: ArcCommander.exe init [--help] [--owner <owner>] [--repositoryadress <repository adress>] [--editorpath <editor path>]
+USAGE: arc init [--help] [--owner <owner>] [--repositoryadress <repository adress>] [--editorpath <editor path>]
 
 OPTIONS:
 
@@ -104,7 +104,7 @@ OPTIONS:
 #### investigation:
 
 ```powershell
-USAGE: ArcCommander.exe investigation [--help] [<subcommand> [<options>]]
+USAGE: arc investigation [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -116,7 +116,7 @@ SUBCOMMANDS:
     publication <publication verbs>
                           Publication functions
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -126,7 +126,7 @@ OPTIONS:
 ##### investigation create
 
 ```powershell
-USAGE: ArcCommander.exe investigation create [--help] --identifier <investigation identifier> [--title <title>]
+USAGE: arc investigation create [--help] --identifier <investigation identifier> [--title <title>]
                                              [--description <description>] [--submissiondate <submission date>]
                                              [--publicreleasedate <public release date>]
 
@@ -147,7 +147,7 @@ OPTIONS:
 ##### investigation update
 
 ```powershell
-USAGE: ArcCommander.exe investigation update [--help] --identifier <investigation identifier> [--title <title>]
+USAGE: arc investigation update [--help] --identifier <investigation identifier> [--title <title>]
                                              [--description <description>] [--submissiondate <submission date>]
                                              [--publicreleasedate <public release date>]
 
@@ -168,7 +168,7 @@ OPTIONS:
 ##### investigation delete
 
 ```powershell
-USAGE: ArcCommander.exe investigation delete [--help] --identifier <investigation identifier>
+USAGE: arc investigation delete [--help] --identifier <investigation identifier>
 
 OPTIONS:
 
@@ -182,7 +182,7 @@ OPTIONS:
 ##### investigation person
 
 ```powershell
-USAGE: ArcCommander.exe investigation person [--help] [<subcommand> [<options>]]
+USAGE: arc investigation person [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -198,7 +198,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a person registered in the arc investigation
     list                  List all persons registered in the arc investigation
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -241,7 +241,7 @@ OPTIONS:
 ##### investigation person edit
 
 ```powershell
-USAGE: ArcCommander.exe investigation person edit [--help] --lastname <last name> --firstname <first name>
+USAGE: arc investigation person edit [--help] --lastname <last name> --firstname <first name>
                                                   [--midinitials <mid initials>]
 
 OPTIONS:
@@ -259,7 +259,7 @@ OPTIONS:
 ##### investigation person register
 
 ```powershell
-USAGE: ArcCommander.exe investigation person register [--help] --lastname <last name> --firstname <first name>
+USAGE: arc investigation person register [--help] --lastname <last name> --firstname <first name>
                                                       [--midinitials <mid initials>] [--email <e mail>]
                                                       [--phone <phone number>] [--fax <fax number>] [--address <adress>]
                                                       [--affiliation <affiliation>] [--roles <roles>]
@@ -299,7 +299,7 @@ OPTIONS:
 ##### investigation person unregister
 
 ```powershell
-USAGE: ArcCommander.exe investigation person register [--help] --lastname <last name> --firstname <first name>
+USAGE: arc investigation person register [--help] --lastname <last name> --firstname <first name>
                                                       [--midinitials <mid initials>] [--email <e mail>]
                                                       [--phone <phone number>] [--fax <fax number>] [--address <adress>]
                                                       [--affiliation <affiliation>] [--roles <roles>]
@@ -338,7 +338,7 @@ OPTIONS:
 ##### investigation person get
 
 ```powershell
-USAGE: ArcCommander.exe investigation person get [--help] --lastname <last name> --firstname <first name>
+USAGE: arc investigation person get [--help] --lastname <last name> --firstname <first name>
                                                  [--midinitials <mid initials>]
 
 OPTIONS:
@@ -357,7 +357,7 @@ OPTIONS:
 ##### investigation publication
 
 ```powershell
-USAGE: ArcCommander.exe investigation publication [--help] [<subcommand> [<options>]]
+USAGE: arc investigation publication [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -372,7 +372,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a publication registered in the arc investigation
     list                  List all publication registered in the arc investigation
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -382,7 +382,7 @@ OPTIONS:
 ##### investigation publication update
 
 ```powershell
-USAGE: ArcCommander.exe investigation publication update [--help] --doi <doi> [--pubmedid <pubmed id>]
+USAGE: arc investigation publication update [--help] --doi <doi> [--pubmedid <pubmed id>]
                                                          [--authorlist <author list>] [--title <publication title>]
                                                          [--status <publication status>]
                                                          [--statustermaccessionnumber <publication status term accession number>]
@@ -410,7 +410,7 @@ OPTIONS:
 ##### investigation publication edit
 
 ```powershell
-USAGE: ArcCommander.exe investigation publication edit [--help] --doi <doi>
+USAGE: arc investigation publication edit [--help] --doi <doi>
 
 OPTIONS:
 
@@ -421,7 +421,7 @@ OPTIONS:
 ##### investigation publication register
 
 ```powershell
-USAGE: ArcCommander.exe investigation publication register [--help] --doi <doi> [--pubmedid <pubmed id>]
+USAGE: arc investigation publication register [--help] --doi <doi> [--pubmedid <pubmed id>]
                                                            [--authorlist <author list>] [--title <publication title>]
                                                            [--status <publication status>]
                                                            [--statustermaccessionnumber <publication status term accession number>]
@@ -449,7 +449,7 @@ OPTIONS:
 ##### investigation publication unregister
 
 ```powershell
-USAGE: ArcCommander.exe investigation publication unregister [--help] --doi <doi>
+USAGE: arc investigation publication unregister [--help] --doi <doi>
 
 OPTIONS:
 
@@ -460,7 +460,7 @@ OPTIONS:
 ##### investigation publication get
 
 ```powershell
-USAGE: ArcCommander.exe investigation publication get [--help] --doi <doi>
+USAGE: arc investigation publication get [--help] --doi <doi>
 
 OPTIONS:
 
@@ -473,7 +473,7 @@ OPTIONS:
 #### study:
 
 ```powershell
-USAGE: ArcCommander.exe study [--help] [<subcommand> [<options>]]
+USAGE: arc study [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -498,7 +498,7 @@ SUBCOMMANDS:
     protocol <protocol verbs>
                           Protocol functions
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -508,7 +508,7 @@ OPTIONS:
 ##### study init
 
 ```powershell
-USAGE: ArcCommander.exe study init [--help] --identifier <study identifier>
+USAGE: arc study init [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -522,7 +522,7 @@ OPTIONS:
 ##### study register
 
 ```powershell
-USAGE: ArcCommander.exe study register [--help] --identifier <study identifier> [--title <title>] [--description <description>]
+USAGE: arc study register [--help] --identifier <study identifier> [--title <title>] [--description <description>]
                                        [--submissiondate <submission date>] [--publicreleasedate <public release date>]
 
 OPTIONS:
@@ -544,7 +544,7 @@ OPTIONS:
 ##### study add
 
 ```powershell
-USAGE: ArcCommander.exe study add [--help] --identifier <study identifier> [--title <title>] [--description <description>]
+USAGE: arc study add [--help] --identifier <study identifier> [--title <title>] [--description <description>]
                                   [--submissiondate <submission date>] [--publicreleasedate <public release date>]
 
 OPTIONS:
@@ -566,7 +566,7 @@ OPTIONS:
 ##### study delete
 
 ```powershell
-USAGE: ArcCommander.exe study delete [--help] --identifier <study identifier>
+USAGE: arc study delete [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -580,7 +580,7 @@ OPTIONS:
 ##### study unregister
 
 ```powershell
-USAGE: ArcCommander.exe study unregister [--help] --identifier <study identifier>
+USAGE: arc study unregister [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -594,7 +594,7 @@ OPTIONS:
 ##### study remove
 
 ```powershell
-USAGE: ArcCommander.exe study remove [--help] --identifier <study identifier>
+USAGE: arc study remove [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -608,7 +608,7 @@ OPTIONS:
 ##### study update
 
 ```powershell
-USAGE: ArcCommander.exe study update [--help] --identifier <study identifier> [--title <title>] [--description <description>]
+USAGE: arc study update [--help] --identifier <study identifier> [--title <title>] [--description <description>]
                                      [--submissiondate <submission date>] [--publicreleasedate <public release date>]
 
 OPTIONS:
@@ -630,7 +630,7 @@ OPTIONS:
 ##### study edit
 
 ```powershell
-USAGE: ArcCommander.exe study edit [--help] --identifier <study identifier>
+USAGE: arc study edit [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -645,7 +645,7 @@ OPTIONS:
 ##### study get
 
 ```powershell
-USAGE: ArcCommander.exe study get [--help] --identifier <study identifier>
+USAGE: arc study get [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -661,7 +661,7 @@ OPTIONS:
 ##### study person
 
 ```powershell
-USAGE: ArcCommander.exe study person [--help] [<subcommand> [<options>]]
+USAGE: arc study person [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -677,7 +677,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a person registered in the arc investigation study
     list                  List all persons registered in the arc investigation
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -688,7 +688,7 @@ OPTIONS:
 ##### study person update
 
 ```powershell
-USAGE: ArcCommander.exe study person update [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
+USAGE: arc study person update [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
                                             [--midinitials <mid initials>] [--email <e mail>] [--phone <phone number>]
                                             [--fax <fax number>] [--address <adress>] [--affiliation <affiliation>]
                                             [--roles <roles>] [--rolestermaccessionnumber <roles term accession number>]
@@ -729,7 +729,7 @@ OPTIONS:
 ##### study person edit
 
 ```powershell
-USAGE: ArcCommander.exe study person edit [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
+USAGE: arc study person edit [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
                                           [--midinitials <mid initials>]
 
 OPTIONS:
@@ -749,7 +749,7 @@ OPTIONS:
 ##### study person register
 
 ```powershell
-USAGE: ArcCommander.exe study person register [--help] --studyidentifier <string> --lastname <last name>
+USAGE: arc study person register [--help] --studyidentifier <string> --lastname <last name>
                                               --firstname <first name> [--midinitials <mid initials>] [--email <e mail>]
                                               [--phone <phone number>] [--fax <fax number>] [--address <adress>]
                                               [--affiliation <affiliation>] [--roles <roles>]
@@ -791,7 +791,7 @@ OPTIONS:
 ##### study person unregister
 
 ```powershell
-USAGE: ArcCommander.exe study person unregister [--help] --studyidentifier <string> --lastname <last name>
+USAGE: arc study person unregister [--help] --studyidentifier <string> --lastname <last name>
                                                 --firstname <first name> [--midinitials <mid initials>]
 
 OPTIONS:
@@ -811,7 +811,7 @@ OPTIONS:
 ##### study person get
 
 ```powershell
-USAGE: ArcCommander.exe study person get [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
+USAGE: arc study person get [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
                                          [--midinitials <mid initials>]
 
 OPTIONS:
@@ -831,7 +831,7 @@ OPTIONS:
 ##### study publication 
 
 ```powershell
-USAGE: ArcCommander.exe study publication [--help] [<subcommand> [<options>]]
+USAGE: arc study publication [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -846,7 +846,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a publication registered in the arc investigation study
     list                  List all publication registered in the arc investigation study
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -856,7 +856,7 @@ OPTIONS:
 ##### study publication update
 
 ```powershell
-USAGE: ArcCommander.exe study publication update [--help] --studyidentifier <string> --doi <doi> [--pubmedid <pubmed id>]
+USAGE: arc study publication update [--help] --studyidentifier <string> --doi <doi> [--pubmedid <pubmed id>]
                                                  [--authorlist <author list>] [--title <publication title>]
                                                  [--status <publication status>]
                                                  [--statustermaccessionnumber <publication status term accession number>]
@@ -886,7 +886,7 @@ OPTIONS:
 ##### study publication edit
 
 ```powershell
-USAGE: ArcCommander.exe study publication edit [--help] --studyidentifier <string> --doi <doi>
+USAGE: arc study publication edit [--help] --studyidentifier <string> --doi <doi>
 
 OPTIONS:
 
@@ -899,7 +899,7 @@ OPTIONS:
 ##### study publication register
 
 ```powershell
-USAGE: ArcCommander.exe study publication register [--help] --studyidentifier <string> --doi <doi> [--pubmedid <pubmed id>]
+USAGE: arc study publication register [--help] --studyidentifier <string> --doi <doi> [--pubmedid <pubmed id>]
                                                    [--authorlist <author list>] [--title <publication title>]
                                                    [--status <publication status>]
                                                    [--statustermaccessionnumber <publication status term accession number>]
@@ -929,7 +929,7 @@ OPTIONS:
 ##### study publication unregister
 
 ```powershell
-USAGE: ArcCommander.exe study publication unregister [--help] --studyidentifier <string> --doi <doi>
+USAGE: arc study publication unregister [--help] --studyidentifier <string> --doi <doi>
 
 OPTIONS:
 
@@ -942,7 +942,7 @@ OPTIONS:
 ##### study publication get
 
 ```powershell
-USAGE: ArcCommander.exe study publication get [--help] --studyidentifier <string> --doi <doi>
+USAGE: arc study publication get [--help] --studyidentifier <string> --doi <doi>
 
 OPTIONS:
 
@@ -958,7 +958,7 @@ OPTIONS:
 ##### study design
 
 ```powershell
-USAGE: ArcCommander.exe study design [--help] [<subcommand> [<options>]]
+USAGE: arc study design [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -974,7 +974,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a design registered in the arc investigation study
     list                  List all design registered in the arc investigation study
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -984,7 +984,7 @@ OPTIONS:
 ##### study design update
 
 ```powershell
-USAGE: ArcCommander.exe study design update [--help] --studyidentifier <string> --designtype <design type>
+USAGE: arc study design update [--help] --studyidentifier <string> --designtype <design type>
                                             [--typetermaccessionnumber <type term accession number>]
                                             [--typetermsourceref <type term source ref>]
 
@@ -1008,7 +1008,7 @@ OPTIONS:
 ##### study design edit
 
 ```powershell
-USAGE: ArcCommander.exe study design edit [--help] --studyidentifier <string> --designtype <design type>
+USAGE: arc study design edit [--help] --studyidentifier <string> --designtype <design type>
 
 OPTIONS:
 
@@ -1025,7 +1025,7 @@ OPTIONS:
 ##### study design register
 
 ```powershell
-USAGE: ArcCommander.exe study design register [--help] --studyidentifier <string> --designtype <design type>
+USAGE: arc study design register [--help] --studyidentifier <string> --designtype <design type>
                                               [--typetermaccessionnumber <type term accession number>]
                                               [--typetermsourceref <type term source ref>]
 
@@ -1049,7 +1049,7 @@ OPTIONS:
 ##### study design unregister
 
 ```powershell
-USAGE: ArcCommander.exe study design unregister [--help] --studyidentifier <string> --designtype <design type>
+USAGE: arc study design unregister [--help] --studyidentifier <string> --designtype <design type>
 
 OPTIONS:
 
@@ -1066,7 +1066,7 @@ OPTIONS:
 ##### study design get
 
 ```powershell
-USAGE: ArcCommander.exe study design get [--help] --studyidentifier <string> --designtype <design type>
+USAGE: arc study design get [--help] --studyidentifier <string> --designtype <design type>
 
 OPTIONS:
 
@@ -1084,7 +1084,7 @@ OPTIONS:
 ##### study factor
 
 ```powershell
-USAGE: ArcCommander.exe study factor [--help] [<subcommand> [<options>]]
+USAGE: arc study factor [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -1099,7 +1099,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a factor registered in the arc investigation study
     list                  List all factor registered in the arc investigation study
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -1110,7 +1110,7 @@ OPTIONS:
 ##### study factor update
 
 ```powershell
-USAGE: ArcCommander.exe study factor update [--help] --studyidentifier <string> --name <name> [--factortype <factor type>]
+USAGE: arc study factor update [--help] --studyidentifier <string> --name <name> [--factortype <factor type>]
                                             [--typetermaccessionnumber <type term accession number>]
                                             [--typetermsourceref <type term source ref>]
 
@@ -1138,7 +1138,7 @@ OPTIONS:
 ##### study factor edit
 
 ```powershell
-USAGE: ArcCommander.exe study factor edit [--help] --studyidentifier <string> --name <name>
+USAGE: arc study factor edit [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1155,7 +1155,7 @@ OPTIONS:
 ##### study factor register
 
 ```powershell
-USAGE: ArcCommander.exe study factor register [--help] --studyidentifier <string> --name <name> [--factortype <factor type>]
+USAGE: arc study factor register [--help] --studyidentifier <string> --name <name> [--factortype <factor type>]
                                               [--typetermaccessionnumber <type term accession number>]
                                               [--typetermsourceref <type term source ref>]
 
@@ -1183,7 +1183,7 @@ OPTIONS:
 ##### study factor unregister
 
 ```powershell
-USAGE: ArcCommander.exe study factor unregister [--help] --studyidentifier <string> --name <name>
+USAGE: arc study factor unregister [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1200,7 +1200,7 @@ OPTIONS:
 ##### study factor get
 
 ```powershell
-USAGE: ArcCommander.exe study factor get [--help] --studyidentifier <string> --name <name>
+USAGE: arc study factor get [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1217,7 +1217,7 @@ OPTIONS:
 ##### study protocol
 
 ```powershell
-USAGE: ArcCommander.exe study protocol [--help] [<subcommand> [<options>]]
+USAGE: arc study protocol [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -1232,7 +1232,7 @@ SUBCOMMANDS:
     get <get args>        Get the metadata of a protocol registered in the arc investigation study
     list                  List all protocol registered in the arc investigation study
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -1242,7 +1242,7 @@ OPTIONS:
 ##### study protocol update
 
 ```powershell
-USAGE: ArcCommander.exe study protocol update [--help] --studyidentifier <string> --name <name>
+USAGE: arc study protocol update [--help] --studyidentifier <string> --name <name>
                                               [--protocoltype <protocol type>]
                                               [--typetermaccessionnumber <type term accession number>]
                                               [--typetermsourceref <type term source ref>] [--description <description>]
@@ -1304,7 +1304,7 @@ OPTIONS:
 ##### study protocol edit
 
 ```powershell
-USAGE: ArcCommander.exe study protocol edit [--help] --studyidentifier <string> --name <name>
+USAGE: arc study protocol edit [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1320,7 +1320,7 @@ OPTIONS:
 ##### study protocol register
 
 ```powershell
-USAGE: ArcCommander.exe study protocol register [--help] --studyidentifier <string> --name <name>
+USAGE: arc study protocol register [--help] --studyidentifier <string> --name <name>
                                                 [--protocoltype <protocol type>]
                                                 [--typetermaccessionnumber <type term accession number>]
                                                 [--typetermsourceref <type term source ref>] [--description <description>]
@@ -1382,7 +1382,7 @@ OPTIONS:
 ##### study protocol unregister
 
 ```powershell
-USAGE: ArcCommander.exe study protocol unregister [--help] --studyidentifier <string> --name <name>
+USAGE: arc study protocol unregister [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1398,7 +1398,7 @@ OPTIONS:
 ##### study protocol get
 
 ```powershell
-USAGE: ArcCommander.exe study protocol get [--help] --studyidentifier <string> --name <name>
+USAGE: arc study protocol get [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1417,7 +1417,7 @@ OPTIONS:
 #### assay:
 
 ```powershell
-USAGE: ArcCommander.exe assay [--help] [<subcommand> [<options>]]
+USAGE: arc assay [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -1437,7 +1437,7 @@ SUBCOMMANDS:
     get <get args>        Gets the values of an existing assay
     list                  List all assays registered in the arc
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -1447,7 +1447,7 @@ OPTIONS:
 ##### assay init
 
 ```powershell
-USAGE: ArcCommander.exe assay init [--help] --assayidentifier <assay identifier>
+USAGE: arc assay init [--help] --assayidentifier <assay identifier>
 
 OPTIONS:
 
@@ -1460,7 +1460,7 @@ OPTIONS:
 ##### assay register
 
 ```powershell
-USAGE: ArcCommander.exe assay register [--help] [--studyidentifier <string>] --assayidentifier <string>
+USAGE: arc assay register [--help] [--studyidentifier <string>] --assayidentifier <string>
                                        [--measurementtype <measurement type>]
                                        [--measurementtypetermaccessionnumber <measurement type accession>]
                                        [--measurementtypetermsourceref <measurement type term source>]
@@ -1504,7 +1504,7 @@ OPTIONS:
 ##### assay add
 
 ```powershell
-USAGE: ArcCommander.exe assay add [--help] [--studyidentifier <string>] --assayidentifier <string>
+USAGE: arc assay add [--help] [--studyidentifier <string>] --assayidentifier <string>
                                   [--measurementtype <measurement type>]
                                   [--measurementtypetermaccessionnumber <measurement type accession>]
                                   [--measurementtypetermsourceref <measurement type term source>]
@@ -1548,7 +1548,7 @@ OPTIONS:
 ##### assay delete
 
 ```powershell
-USAGE: ArcCommander.exe assay delete [--help] --assayidentifier <assay identifier>
+USAGE: arc assay delete [--help] --assayidentifier <assay identifier>
 
 OPTIONS:
 
@@ -1561,7 +1561,7 @@ OPTIONS:
 ##### assay unregister
 
 ```powershell
-USAGE: ArcCommander.exe assay unregister [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
+USAGE: arc assay unregister [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
 
 OPTIONS:
 
@@ -1576,7 +1576,7 @@ OPTIONS:
 ##### assay remove
 
 ```powershell
-USAGE: ArcCommander.exe assay remove [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
+USAGE: arc assay remove [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
 
 OPTIONS:
 
@@ -1591,7 +1591,7 @@ OPTIONS:
 ##### assay update
 
 ```powershell
-USAGE: ArcCommander.exe assay update [--help] [--studyidentifier <string>] --assayidentifier <string>
+USAGE: arc assay update [--help] [--studyidentifier <string>] --assayidentifier <string>
                                      [--measurementtype <measurement type>]
                                      [--measurementtypetermaccessionnumber <measurement type accession>]
                                      [--measurementtypetermsourceref <measurement type term source>]
@@ -1635,7 +1635,7 @@ OPTIONS:
 ##### assay edit
 
 ```powershell
-USAGE: ArcCommander.exe assay edit [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
+USAGE: arc assay edit [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
 
 OPTIONS:
 
@@ -1649,7 +1649,7 @@ OPTIONS:
 ##### assay move
 
 ```powershell
-USAGE: ArcCommander.exe assay move [--help] --studyidentifier <study identifier> --assayidentifier <assay identifier>
+USAGE: arc assay move [--help] --studyidentifier <study identifier> --assayidentifier <assay identifier>
                                    --targetstudyidentifier <target study identifier>
 
 OPTIONS:
@@ -1666,7 +1666,7 @@ OPTIONS:
 ##### assay get
 
 ```powershell
-USAGE: ArcCommander.exe assay get [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
+USAGE: arc assay get [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
 
 OPTIONS:
 
@@ -1681,7 +1681,7 @@ OPTIONS:
 #### configuration:
 
 ```powershell
-USAGE: ArcCommander.exe configuration [--help] [<subcommand> [<options>]]
+USAGE: arc configuration [--help] [<subcommand> [<options>]]
 
 SUBCOMMANDS:
 
@@ -1691,7 +1691,7 @@ SUBCOMMANDS:
     set <set args>        Assign the given value to the given name.
     unset <unset args>    Remove the value bound to the given name.
 
-    Use 'ArcCommander.exe <subcommand> --help' for additional information.
+    Use 'arc <subcommand> --help' for additional information.
 
 OPTIONS:
 
@@ -1701,7 +1701,7 @@ OPTIONS:
 ##### configuration list
 
 ```powershell
-USAGE: ArcCommander.exe configuration list [--help] [--local] [--global]
+USAGE: arc configuration list [--help] [--local] [--global]
 
 OPTIONS:
 
@@ -1713,7 +1713,7 @@ OPTIONS:
 ##### configuration edit
 
 ```powershell
-USAGE: ArcCommander.exe configuration edit [--help] [--local] [--global]
+USAGE: arc configuration edit [--help] [--local] [--global]
 
 OPTIONS:
 
@@ -1725,7 +1725,7 @@ OPTIONS:
 ##### configuration set
 
 ```powershell
-USAGE: ArcCommander.exe configuration set [--help] [--local] [--global] --name <string> --value <string>
+USAGE: arc configuration set [--help] [--local] [--global] --name <string> --value <string>
 
 OPTIONS:
 
@@ -1739,7 +1739,7 @@ OPTIONS:
 ##### configuration unset
 
 ```powershell
-USAGE: ArcCommander.exe configuration unset [--help] [--local] [--global] --name <string>
+USAGE: arc configuration unset [--help] [--local] [--global] --name <string>
 
 OPTIONS:
 
