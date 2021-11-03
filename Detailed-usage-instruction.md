@@ -195,7 +195,7 @@ SUBCOMMANDS:
     unregister <remove args>
                           Unregister a person from the given investigation. The person is identified by the full name (first
                           name, last name, mid initials).
-    get <get args>        Get the metadata of a person registered in the arc investigation
+    show <show args>      Show the metadata of a person registered in the arc investigation
     list                  List all persons registered in the arc investigation
 
     Use 'arc <subcommand> --help' for additional information.
@@ -335,10 +335,10 @@ OPTIONS:
     --help                display this list of options.
 ```
 
-##### investigation person get
+##### investigation person show
 
 ```powershell
-USAGE: arc investigation person get [--help] --lastname <last name> --firstname <first name>
+USAGE: arc investigation person show [--help] --lastname <last name> --firstname <first name>
                                                  [--midinitials <mid initials>]
 
 OPTIONS:
@@ -369,7 +369,7 @@ SUBCOMMANDS:
                           Register a publication in the arc investigation with the given assay metadata.
     unregister <remove args>
                           Unregister a publication from the given investigation. The publication is identified by the doi
-    get <get args>        Get the metadata of a publication registered in the arc investigation
+    show <show args>      Show the metadata of a publication registered in the arc investigation
     list                  List all publication registered in the arc investigation
 
     Use 'arc <subcommand> --help' for additional information.
@@ -457,10 +457,10 @@ OPTIONS:
     --help                display this list of options.    
 ```
 
-##### investigation publication get
+##### investigation publication show
 
 ```powershell
-USAGE: arc investigation publication get [--help] --doi <doi>
+USAGE: arc investigation publication show [--help] --doi <doi>
 
 OPTIONS:
 
@@ -488,7 +488,7 @@ SUBCOMMANDS:
     update <update args>  Update an existing study in the arc with the given study metadata
     edit <edit args>      Open and edit an existing study in the arc with a text editor. Arguments passed for this command
                           will be pre-set in the editor.
-    get <get args>        Get the values of a study
+    show <show args>      Show the values of a study
     list                  List all studies registered in the arc
     person <person verbs> Person functions
     publication <publication verbs>
@@ -642,10 +642,10 @@ OPTIONS:
 
 ```
 
-##### study get
+##### study show
 
 ```powershell
-USAGE: arc study get [--help] --identifier <study identifier>
+USAGE: arc study show [--help] --identifier <study identifier>
 
 OPTIONS:
 
@@ -674,7 +674,7 @@ SUBCOMMANDS:
     unregister <remove args>
                           Unregister a person from the given investigation study. The person is identified by the full name
                           (first name, last name, mid initials).
-    get <get args>        Get the metadata of a person registered in the arc investigation study
+    show <show args>      Show the metadata of a person registered in the arc investigation study
     list                  List all persons registered in the arc investigation
 
     Use 'arc <subcommand> --help' for additional information.
@@ -808,10 +808,10 @@ OPTIONS:
 ```
 
 
-##### study person get
+##### study person show
 
 ```powershell
-USAGE: arc study person get [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
+USAGE: arc study person show [--help] --studyidentifier <string> --lastname <last name> --firstname <first name>
                                          [--midinitials <mid initials>]
 
 OPTIONS:
@@ -843,7 +843,7 @@ SUBCOMMANDS:
                           Register a publication in the arc investigation study with the given assay metadata.
     unregister <remove args>
                           Unregister a publication from the given investigation study. The publication is identified by the doi
-    get <get args>        Get the metadata of a publication registered in the arc investigation study
+    show <show args>      Show the metadata of a publication registered in the arc investigation study
     list                  List all publication registered in the arc investigation study
 
     Use 'arc <subcommand> --help' for additional information.
@@ -939,10 +939,10 @@ OPTIONS:
     --help                display this list of options.
 ```
 
-##### study publication get
+##### study publication show
 
 ```powershell
-USAGE: arc study publication get [--help] --studyidentifier <string> --doi <doi>
+USAGE: arc study publication show [--help] --studyidentifier <string> --doi <doi>
 
 OPTIONS:
 
@@ -971,7 +971,7 @@ SUBCOMMANDS:
     unregister <remove args>
                           Unregister a design from the given investigation study. The publication is identified by the design
                           type
-    get <get args>        Get the metadata of a design registered in the arc investigation study
+    show <show args>      Show the metadata of a design registered in the arc investigation study
     list                  List all design registered in the arc investigation study
 
     Use 'arc <subcommand> --help' for additional information.
@@ -1063,10 +1063,10 @@ OPTIONS:
     --help                display this list of options.
 ```
 
-##### study design get
+##### study design show
 
 ```powershell
-USAGE: arc study design get [--help] --studyidentifier <string> --designtype <design type>
+USAGE: arc study design show [--help] --studyidentifier <string> --designtype <design type>
 
 OPTIONS:
 
@@ -1096,7 +1096,7 @@ SUBCOMMANDS:
                           Register a factor in the arc investigation study with the given assay metadata.
     unregister <remove args>
                           Unregister a factor from the given investigation study. The publication is identified by name
-    get <get args>        Get the metadata of a factor registered in the arc investigation study
+    show <show args>      Show the metadata of a factor registered in the arc investigation study
     list                  List all factor registered in the arc investigation study
 
     Use 'arc <subcommand> --help' for additional information.
@@ -1197,10 +1197,10 @@ OPTIONS:
 ```
 
 
-##### study factor get
+##### study factor show
 
 ```powershell
-USAGE: arc study factor get [--help] --studyidentifier <string> --name <name>
+USAGE: arc study factor show [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1229,7 +1229,7 @@ SUBCOMMANDS:
                           Register a protocol in the arc investigation study with the given assay metadata.
     unregister <remove args>
                           Unregister a protocol from the given investigation study. The publication is identified by name
-    get <get args>        Get the metadata of a protocol registered in the arc investigation study
+    show <show args>      Show the metadata of a protocol registered in the arc investigation study
     list                  List all protocol registered in the arc investigation study
 
     Use 'arc <subcommand> --help' for additional information.
@@ -1395,10 +1395,10 @@ OPTIONS:
     --help                display this list of options.
 ```
 
-##### study protocol get
+##### study protocol show
 
 ```powershell
-USAGE: arc study protocol get [--help] --studyidentifier <string> --name <name>
+USAGE: arc study protocol show [--help] --studyidentifier <string> --name <name>
 
 OPTIONS:
 
@@ -1434,7 +1434,7 @@ SUBCOMMANDS:
     edit <edit args>      Open and edit an existing assay in the arc with a text editor. Arguments passed for this command
                           will be pre-set in the editor.
     move <move args>      Move an assay from one study to another
-    get <get args>        Gets the values of an existing assay
+    show <show args>      Show the values of an existing assay
     list                  List all assays registered in the arc
 
     Use 'arc <subcommand> --help' for additional information.
@@ -1663,10 +1663,10 @@ OPTIONS:
     --help                display this list of options.
 ```
 
-##### assay get
+##### assay show
 
 ```powershell
-USAGE: arc assay get [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
+USAGE: arc assay show [--help] [--studyidentifier <study identifier>] --assayidentifier <assay identifier>
 
 OPTIONS:
 
