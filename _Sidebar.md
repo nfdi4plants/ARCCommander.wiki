@@ -30,7 +30,7 @@ __Content__
 5.3 [Editing assay information](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#53-editing-assay-information)  
 5.4 [Removing assays](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#54-removing-assays)  
 5.5 [Moving assays](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#55-moving-assays)  
-6. [ARC Synchronization](https://github.com/nfdi4plants/arcCommander/wiki/6.-ARC-Synchronization)
+6. [ARC Synchronization](https://github.com/nfdi4plants/arcCommander/wiki/6.-ARC-Synchronization)  
 6.1 [Working on a second branch](https://github.com/nfdi4plants/arcCommander/wiki/6.-ARC-Synchronization#61-working-on-a-second-branch)
 
 - [Exemplary scenario – Experimentalist user journey](https://github.com/nfdi4plants/arcCommander/wiki/Exemplary-scenario-%E2%80%93-Experimentalist-user-journey)
