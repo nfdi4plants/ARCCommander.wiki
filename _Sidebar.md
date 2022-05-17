@@ -32,6 +32,7 @@ __Content__
 5.5 [Moving assays](https://github.com/nfdi4plants/arcCommander/wiki/5.-Assay#55-moving-assays)  
 6. [ARC Synchronization](https://github.com/nfdi4plants/arcCommander/wiki/6.-ARC-Synchronization)  
 6.1 [Working on a second branch](https://github.com/nfdi4plants/arcCommander/wiki/6.-ARC-Synchronization#61-working-on-a-second-branch)
+6.2 [Setting a git user](https://github.com/nfdi4plants/arcCommander/wiki/6.-ARC-Synchronization#62-setting-a-git-user)
 
 - [Exemplary scenario – Experimentalist user journey](https://github.com/nfdi4plants/arcCommander/wiki/Exemplary-scenario-%E2%80%93-Experimentalist-user-journey)
 - [Detailed usage instruction](https://github.com/nfdi4plants/arcCommander/wiki/Detailed-usage-instruction)
