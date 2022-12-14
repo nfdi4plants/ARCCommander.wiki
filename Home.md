@@ -1,5 +1,6 @@
-Welcome to the arcCommander wiki!
+# The ARC Commander wiki has moved!
 
-On the Sidebar on the right side of the screen you can find an outline to the of the content in this wiki with a step-by-step explanation of how to use the arcCommander.
+:warning: This wiki is deprecated. :warning: Links to updated documentation below. 
 
-If you look for an exemplary situation of using the arcCommander, checkout the [experimentalist user journey](https://github.com/nfdi4plants/arcCommander/wiki/Exemplary-scenario-–-Experimentalist-user-journey)!
+- **Users** can find ARC Commander info, tutorials and quickstarts in the [DataPLANT knowledge base](https://nfdi4plants.org/nfdi4plants.knowledgebase/).
+- **Developers** can find details about the ARC Commander in the [ARC Commander Dev Docs](https://nfdi4plants.github.io/arcCommander-docs/).
